@@ -1,0 +1,8 @@
+# RMV Capital runtime artifacts
+rmv-capital/LICENSE.RMV
+rmv-capital/build/
+rmv-capital/ledger/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

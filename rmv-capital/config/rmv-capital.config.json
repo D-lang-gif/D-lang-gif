@@ -1,0 +1,17 @@
+{
+  "authString": "SÉPTIMO_ÁNGEL",
+  "licensePath": "./rmv-capital/LICENSE.RMV",
+  "buildPath": "./rmv-capital/build",
+  "destinationAccount": "A,C",
+  "transferAmount": 50000000.00,
+  "currency": "USD",
+  "localNodeUri": "http://localhost:11434/api/generate",
+  "networkNotifyUri": "http://localhost:8000/api/v1/btc/tx",
+  "signingModel": "rmv-sovereign-signing-key",
+  "persistencePaths": [
+    "./rmv-capital/ledger/tx_ids.jsonl",
+    "./rmv-capital/ledger/logs.jsonl",
+    "./rmv-capital/ledger/master_ledger.jsonl"
+  ],
+  "mode": "simulation"
+}
